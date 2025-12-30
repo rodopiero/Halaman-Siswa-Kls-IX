@@ -1,0 +1,281 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: clamp(16px,4vw, 6px);
+    color: white;
+    font-weight: bold;
+    min-width: 100%;
+    max-width: 5%;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.student {
+    background: linear-gradient(180deg,#fff,#FFA1D0);
+    border: 1px solid #464646;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+    width: 100px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+
+}
+
+.student:hover {
+    transform: scale(1.20);
+}
+
+.student img {
+    width: 97%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 1px solid white;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.modal.show {
+    opacity: 5;
+}
+
+.modal-content {
+    background: transparent;
+    backdrop-filter: blur(16px);
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid #ffffff;
+    width: 80%;
+    max-width: 500px;
+    height: 68%;
+    text-align: center;
+    border-radius: 10px;
+    transform: scale(0.7);
+    transition: transform 0.3s ease;
+}
+
+.modal.show .modal-content {
+    transform: scale(1);
+}
+
+.modal-content img {
+    width: 50%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: black;
+}
+
+/* Responsive Design */
+@media (max-width: 100px) {
+    body {
+        padding: 10px;
+    }
+    header {
+        font-size: 3vh;
+        margin-bottom: 15px;
+    }
+    main {
+        gap: 10px;
+    }
+    .student {
+        width: 120px;
+        padding: 10px;
+    }
+    .student img {
+        height: 100px;
+    }
+    .navbar {
+        padding: 5px 10px;
+    }
+    .nav-link {
+        padding: 8px 10px;
+        margin-right: 10px;
+        font-size: 14px;
+    }
+    .modal-content {
+        width: 95%;
+        padding: 15px;
+    }
+    .modal-content img {
+        height: 200px;
+    }
+    .back-button {
+        top: 5px;
+        left: 5px;
+    }
+    .back-link {
+        font-size: 14px;
+        padding: 4px 8px;
+    }
+}
+
+@media (max-width: 100px) {
+    body {
+        padding: 15px;
+    }
+    header {
+        font-size: 10vh;
+        margin-bottom: 18px;
+    }
+    main {
+        gap: 15px;
+    }
+    .student {
+        width: 100%;
+        padding: 12px;
+    }
+    .student img {
+        height: 120px;
+    }
+    .navbar {
+        padding: 8px 15px;
+    }
+    .nav-link {
+        padding: 9px 12px;
+        margin-right: 15px;
+        font-size: 15px;
+    }
+    .modal-content {
+        width: 90%;
+        padding: 18px;
+    }
+    .modal-content img {
+        height: 220px;
+    }
+    .back-button {
+        top: 8px;
+        left: 8px;
+    }
+    .back-link {
+        font-size: 15px;
+        padding: 5px 9px;
+    }
+}
+
+@media (max-width: 100px) {
+    .student {
+        width: 180px;
+        padding: 14px;
+    }
+    .student img {
+        height: 140px;
+    }
+    .modal-content img {
+        height: 240px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .student {
+        width: 220px;
+        padding: 18px;
+    }
+    .student img {
+        height: 160px;
+    }
+    .modal-content img {
+        height: 260px;
+    }
+}
+
+body {
+    background-image: url(istockphoto-1185382671-612x612.jpg);
+    background-position: center;
+    background-size: 320vh;
+}
+
+.box {
+    background: rgb(255, 255, 255);
+    background-size: 100%;
+}
+
+.text {
+    color: white;
+    mix-blend-mode: difference;
+}
+
+.navbar {
+    background: transparent;
+    backdrop-filter: blur(8px); /* Latar belakang gelap untuk box navbar */
+    padding: 10px 20px;
+    border-radius: 8px; /* Membuat sudut melengkung untuk efek box */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Bayangan untuk kedalaman */
+    position: fixed; /* Tetap di atas saat scroll */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 30px;;
+    z-index: 1000;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: flex-start; /* Item di kiri */
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin-right: 20px;
+    border-radius: 5px;
+    width: 50%  ;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Efek transisi untuk berbeda */
+}
+
+.nav-link:hover {
+    background: transparent;
+    background-color: grey; /* Latar belakang saat hover */
+    transform: scale(1.05); /* Sedikit membesar saat hover */
+}
+
+.home {
+    font-weight: bold; /* Membuat "Beranda" lebih menonjol */
+    background-color: #ed3434;
+    background: transparent ; /* Warna biru khusus untuk Beranda */
+}
+
+.home:hover {
+    background-color: #ffffff;
+}

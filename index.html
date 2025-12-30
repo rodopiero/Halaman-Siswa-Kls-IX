@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Kelas IX | Smp Cahaya Bangsa 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="back-button">
+        <a href="Landing Pertama.Html" class="back-link">← Kembali</a>
+    </div>
+    <nav class="navbar">
+        <ul class="nav-list">
+            <li><a href="Landing Pertama.Html" class="nav-link home">Beranda</a></li>
+            <li><a href="#tentang" class="nav-link">Tentang Web</a></li>
+            <li><a href="#hubungi" class="nav-link">Hubungi Kami</a></li>
+        </ul>
+    </nav>
+    <header>
+        <h1>Kelas IX TA 2025/2026</h1>  <!-- Ganti dengan judul kelas Anda -->
+        <p>Kelas IX  Merupakan Kelas Tertinggi Di Sekolah Cahaya Bangsa 1. Awal Kelas IX Masuk Di Sekolah Cahaya Bangsa 1 Ini Adalah TA 2023/2024. 
+            Pada Saat Kelas VII Walikelas Pertamanya Adalah Mem Asian Tionna Tamba S.P , Pada Saat Kelas VIII Walikelasnya Adalah Mr Sumanto Rikki Marudut Siahaan S.Pd , Dan Yang Terakhir Menjadi Wali Kelas 
+            Pada Kelas IX Adalah Mr Emry Kalep Tarigan S.Pd.</p>  <!-- Ganti dengan penjelasan kelas -->
+    </header>
+    
+    <main>
+        <!-- Item 1 -->
+        <div class="student" onclick="openModal('modal1')">
+            <img src="Albern.jpeg" alt="Foto Siswa 1">  <!-- Ganti src dengan path gambar siswa -->
+            <h3>Albern</h3>  <!-- Ganti dengan nama siswa -->
+        </div>
+        
+        <!-- Item 2 -->
+        <div class="student" onclick="openModal('modal2')">
+            <img src="andre2.JPG" alt="Foto Siswa 2">
+            <h3>Andre</h3>
+        </div>
+        
+        <!-- Item 3 -->
+        <div class="student" onclick="openModal('modal3')">
+            <img src="denis.jpeg" alt="Foto Siswa 3">
+            <h3>Dennis</h3>
+        </div>
+        
+        <!-- Item 4 -->
+        <div class="student" onclick="openModal('modal4')">
+            <img src="images/siswa4.jpg" alt="Foto Siswa 4">
+            <h3>Hanna</h3>
+        </div>
+        
+        <!-- Item 5 -->
+        <div class="student" onclick="openModal('modal5')">
+            <img src="joe.jpeg" alt="Foto Siswa 5">
+            <h3>Joe</h3>
+        </div>
+        
+        <!-- Item 6 -->
+        <div class="student" onclick="openModal('modal6')">
+            <img src="images/siswa6.jpg" alt="Foto Siswa 6">
+            <h3>Joey</h3>
+        </div>
+
+        <!-- Item 7 -->
+        <div class="student" onclick="openModal('modal7')">
+            <img src="jonathan.JPG" alt="Foto Siswa 7">
+            <h3>Jonathan</h3>
+        </div>
+
+        <!-- Item 8 -->
+        <div class="student" onclick="openModal('modal8')">
+            <img src="images/siswa8.jpg" alt="Foto Siswa 8">
+            <h3>Kezia</h3>
+        </div>
+
+        <!-- Item 9 -->
+        <div class="student" onclick="openModal('modal9')">
+            <img src="ameng.jpeg" alt="Foto Siswa 9">
+            <h3>Ameng</h3>
+        </div>
+
+        <!-- Item 10 -->
+        <div class="student" onclick="openModal('modal10')">
+            <img src="niko.jpeg" alt="Foto Siswa 10">
+            <h3>Niko</h3>
+        </div>
+
+        <!-- Item 11 -->
+        <div class="student" onclick="openModal('modal11')">
+            <img src="images/siswa11.jpg" alt="Foto Siswa 11">
+            <h3>Rinda</h3>
+        </div>
+
+        <!-- Item 12 -->
+        <div class="student" onclick="openModal('modal12')">
+            <img src="rodo.jpeg" alt="Foto Siswa 12">
+            <h3>Rodo</h3>
+        </div>
+
+        <!-- Item 13 -->
+        <div class="student" onclick="openModal('modal13')">
+            <img src="images/siswa13.jpg" alt="Foto Siswa 13">
+            <h3>Sthefany</h3>
+        </div>
+
+        <!-- Item 14 -->
+        <div class="student" onclick="openModal('modal14')">
+            <img src="yuwen.jpeg" alt="Foto Siswa 14">
+            <h3>Yuwen</h3>
+        </div>
+
+        <!-- Item 15 -->
+        <div class="student" onclick="openModal('modal15')">
+            <img src="zio.jpeg" alt="Foto Siswa 15">
+            <h3>Zio</h3>
+        </div>
+
+        <!-- Item 16 -->
+        <div class="student" onclick="openModal('modal16')">
+            <img src="images/siswa16.jpg" alt="Foto Siswa 16">
+            <h3>Tifany</h3>
+        </div>
+
+        <!-- Item 17 -->
+        <div class="student" onclick="openModal('modal17')">
+            <img src="images/siswa17.jpg" alt="Foto Siswa 17">
+            <h3>Blessy</h3>
+        </div>
+
+
+        <!-- Duplikasi blok di atas untuk menambah hingga 18 item. Ganti ID modal (modal18, dll.) dan panggil openModal('modal18'). -->
+    </main>
+    
+    <!-- Modal 1 -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal1')">&times;</span>
+            <img src="Albern.jpeg" alt=" ">
+            <h2>Albern Adelino Manurung</h2>
+            <p>Albern Ini Adalah Anak Yang Aktif.😅</p>  <!-- Ganti dengan penjelasan singkat siswa -->
+        </div>
+    </div>
+    
+    <!-- Modal 2 -->
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal2')">&times;</span>
+            <img src="andre2.JPG" alt="Foto Siswa 2">
+            <h2>Anugerah Malachi Andreas Pasaribu</h2>
+            <p>Sedikit penjelasan: Siswa ini suka musik dan sering tampil di acara sekolah.</p>
+        </div>
+    </div>
+    
+    <!-- Modal 3 -->
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal3')">&times;</span>
+            <img src="denis.jpeg" alt="Foto Siswa 3">
+            <h2>Dennis Kendric Kho</h2>
+            <p>Sedikit penjelasan: Siswa ini berbakat dalam matematika dan suka bermain game.</p>
+        </div>
+    </div>
+    
+    <!-- Modal 4 -->
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal4')">&times;</span>
+            <img src="images/siswa4.jpg" alt="Foto Siswa 4">
+            <h2>Hanna Valeria Sianipar</h2>
+            <p>Sedikit penjelasan: Siswa ini aktif dalam kegiatan sosial dan suka traveling.</p>
+        </div>
+    </div>
+    
+    <!-- Modal 5 -->
+    <div id="modal5" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal5')">&times;</span>
+            <img src="joe.jpeg" alt="Foto Siswa 5">
+            <h2>Joe Howardman Haloho</h2>
+            <p>Sedikit penjelasan: Siswa ini suka seni dan sering menggambar.</p>
+        </div>
+    </div>
+    
+    <!-- Modal 6 -->
+    <div id="modal6" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal6')">&times;</span>
+            <img src="images/siswa6.jpg" alt="Foto Siswa 6">
+            <h2>Joey Jessica</h2>
+            <p>Sedikit penjelasan: Siswa ini berprestasi dalam olimpiade sains.</p>
+        </div>
+    </div>
+
+    <!-- Modal 7 -->
+    <div id="modal7" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal7')">&times;</span>
+            <img src="jonathan.JPG" alt="Foto Siswa 7">
+            <h2>Jonathan Rizki Hutasoit</h2>
+            <p>Sedikit penjelasan: Siswa ini suka olahraga dan aktif dalam klub sepak bola.</p>
+        </div>
+    </div>
+
+    <!-- Modal 8 -->
+    <div id="modal8" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal8')">&times;</span>
+            <img src="images/siswa8.jpg" alt="Foto Siswa 8">
+            <h2>Kezia Cang</h2>
+            <p>Sedikit penjelasan: Siswa ini berbakat dalam seni musik dan suka bernyanyi.</p>
+        </div>
+    </div>
+
+    <!-- Modal 9 -->
+    <div id="modal9" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal9')">&times;</span>
+            <img src="ameng.jpeg" alt="Foto Siswa 9">
+            <h2>Ng Yong Meng</h2>
+            <p>Sedikit penjelasan: Siswa ini suka membaca buku dan memiliki hobi fotografi.</p>
+        </div>
+    </div>
+
+    <!-- Modal 10 -->
+    <div id="modal10" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal10')">&times;</span>
+            <img src="niko.jpeg" alt="Foto Siswa 10">
+            <h2>Niko Huang</h2>
+            <p>Sedikit penjelasan: Siswa ini aktif dalam kegiatan sosial dan suka membantu orang lain.</p>
+        </div>
+    </div>
+
+    <!-- Modal 11 -->
+    <div id="modal11" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal11')">&times;</span>
+            <img src="images/siswa11.jpg" alt="Foto Siswa 11">
+            <h2>Rinda Gemilang Sijabat</h2>
+            <p>Sedikit penjelasan: Siswa ini berprestasi dalam olahraga renang dan suka berenang.</p>
+        </div>
+    </div>
+
+    <!-- Modal 12 -->
+    <div id="modal12" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal12')">&times;</span>
+            <img src="rodo.jpeg" alt="Foto Siswa 12">
+            <h2>Rodoasi Piero Sianturi</h2>
+            <p>Sedikit penjelasan: Siswa ini suka memasak dan sering membuat kue untuk acara sekolah.</p>
+        </div>
+    </div>
+
+    <!-- Modal 13 -->
+    <div id="modal13" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal13')">&times;</span>
+            <img src="images/siswa13.jpg" alt="Foto Siswa 13">
+            <h2>Sthefany Pricilia Lumbantoruan</h2>
+            <p>Sedikit penjelasan: Siswa ini berbakat dalam bahasa dan suka belajar bahasa asing.</p>
+        </div>
+    </div>
+
+    <!-- Modal 14 -->
+    <div id="modal14" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal14')">&times;</span>
+            <img src="yuwen.jpeg" alt="Foto Siswa 14">
+            <h2>Yuwen Yibertson</h2>
+            <p>Sedikit penjelasan: Siswa ini aktif dalam teater dan suka berakting.</p>
+        </div>
+    </div>
+
+    <!-- Modal 15 -->
+    <div id="modal15" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal15')">&times;</span>
+            <img src="zio.jpeg" alt="Foto Siswa 15">
+            <h2>Zio Alvaro Munthe</h2>
+            <p>Sedikit penjelasan: Siswa ini suka teknologi dan sering membuat proyek kecil.</p>
+        </div>
+    </div>
+
+    <!-- Modal 16 -->
+    <div id="modal16" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal16')">&times;</span>
+            <img src="images/siswa16.jpg" alt="Foto Siswa 16">
+            <h2>Tifany Angelica</h2>
+            <p>Sedikit penjelasan: Siswa ini berprestasi dalam seni tari dan suka menari.</p>
+        </div>
+    </div>
+
+    <!-- Modal 17 -->
+    <div id="modal17" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal17')">&times;</span>
+            <img src="images/siswa17.jpg" alt="Foto Siswa 17">
+            <h2>BLESSY KIRSTEN FERRARI PANGGABEAN</h2>
+            <p>Sedikit penjelasan: Siswa ini suka alam dan sering hiking atau berjalan-jalan di luar.</p>
+        </div>
+    </div>
+
+
+    <!-- Duplikasi modal di atas untuk menambah hingga 18. Ganti ID (modal18, dll.) dan isi konten. -->
+    
+    <script src="script.js"></script>
+</body>
+</html>
